@@ -2,8 +2,8 @@ export const SITE = {
   name: 'Indusglobal Export',
   shortName: 'Indusglobal',
   tagline: 'Bridging Indian Excellence with Global Markets',
-  email: 'infoindusglobalexport@gmail.com',
-  phones: ['+91 7986347937', '+91 7986990573'],
+  email: 'info@indusglobalexport.com',
+  phones: ['+91 9557213704', '+91 7986990573'],
   address: {
     line: 'Chandigarh, India',
     full: 'Chandigarh, India',

@@ -4,6 +4,7 @@ export interface BlogBlock {
   items?: string[];
 }
 
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -18,6 +19,7 @@ export interface BlogPost {
   content: BlogBlock[];
 }
 
+
 export const BLOG_CATEGORIES = [
   'Export Insights',
   'Industry Trends',
@@ -26,6 +28,7 @@ export const BLOG_CATEGORIES = [
   'Market Guides',
   'Company News',
 ];
+
 
 export const BLOG_POSTS: BlogPost[] = [
   {
@@ -216,22 +219,26 @@ export const BLOG_POSTS: BlogPost[] = [
         'India has established itself as one of the world’s leading destinations for sourcing premium leather products. With skilled craftsmanship, advanced manufacturing capabilities and competitive pricing, an Indian leather goods exporter provides global buyers with reliable solutions for bulk sourcing, private labeling and customized production.',
     },
 
+
     {
       type: 'paragraph',
       text:
         'As global fashion brands, retailers and wholesalers look for dependable suppliers, Indian leather goods manufacturers are gaining attention for their quality, flexibility and ability to deliver products that meet international standards. From leather bags and wallets to belts, accessories and lifestyle products, India continues to expand its presence in the global leather market.',
     },
 
+
     {
       type: 'heading',
       text: 'Current Trends in the Global Leather Market',
     },
+
 
     {
       type: 'paragraph',
       text:
         'The global leather industry is undergoing major changes due to increasing demand for premium products, sustainability requirements and technological advancements. International buyers are now focusing on suppliers who can provide consistent quality, ethical sourcing practices and transparent supply chains.',
     },
+
 
     {
       type: 'list',
@@ -244,10 +251,12 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
 
+
     {
       type: 'heading',
       text: 'Why Global Buyers Choose Indian Leather Goods Exporters',
     },
+
 
     {
       type: 'paragraph',
@@ -255,10 +264,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'India’s leather industry combines traditional craftsmanship with modern production techniques. This unique combination allows Indian suppliers to create high-quality leather products while maintaining competitive pricing for international markets.',
     },
 
+
     {
       type: 'heading',
       text: 'Skilled Craftsmanship and Manufacturing Expertise',
     },
+
 
     {
       type: 'paragraph',
@@ -266,10 +277,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'Indian artisans have generations of experience in leather craftsmanship. This expertise allows manufacturers to produce detailed designs, handmade leather goods and customized products according to buyer requirements.',
     },
 
+
     {
       type: 'heading',
       text: 'Competitive Pricing and Bulk Production Capability',
     },
+
 
     {
       type: 'paragraph',
@@ -277,10 +290,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'One of the biggest advantages of sourcing leather products from India is cost efficiency. Indian manufacturers provide competitive pricing without compromising product quality, making India an attractive destination for wholesalers, retailers and fashion brands.',
     },
 
+
     {
       type: 'heading',
       text: 'Custom Manufacturing and Private Label Solutions',
     },
+
 
     {
       type: 'paragraph',
@@ -288,10 +303,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'Many international buyers prefer working with suppliers who can manufacture products according to their brand identity. Indian leather goods suppliers offer custom designs, logo branding, packaging solutions and OEM manufacturing services.',
     },
 
+
     {
       type: 'heading',
       text: 'Top Emerging Markets for Indian Leather Goods Exporters in 2026',
     },
+
 
     {
       type: 'paragraph',
@@ -299,10 +316,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'Emerging economies are creating new opportunities for Indian leather exporters due to rising incomes, growing fashion awareness and increasing demand for durable lifestyle products.',
     },
 
+
     {
       type: 'heading',
       text: 'Southeast Asia: Growing Demand for Leather Products',
     },
+
 
     {
       type: 'paragraph',
@@ -310,10 +329,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'Countries such as Vietnam, Indonesia, Thailand and Malaysia represent promising markets for Indian leather goods. Growing middle-class populations, expanding retail sectors and increasing online shopping trends are driving demand for leather bags, accessories and footwear.',
     },
 
+
     {
       type: 'heading',
       text: 'Africa: A Rising Opportunity for Indian Leather Suppliers',
     },
+
 
     {
       type: 'paragraph',
@@ -321,10 +342,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'African markets including South Africa, Kenya and Nigeria are experiencing increased demand for quality fashion products. Indian leather exporters can support these markets with affordable, durable and stylish leather products.',
     },
 
+
     {
       type: 'heading',
       text: 'Latin America: Expanding Fashion and Lifestyle Market',
     },
+
 
     {
       type: 'paragraph',
@@ -332,16 +355,19 @@ export const BLOG_POSTS: BlogPost[] = [
         'Brazil, Mexico and Argentina offer significant opportunities for Indian leather goods suppliers. Growing fashion industries and increasing consumer spending are creating demand for premium leather accessories and lifestyle products.',
     },
 
+
     {
       type: 'heading',
       text: 'Importance of Sustainable Leather Production',
     },
+
 
     {
       type: 'paragraph',
       text:
         'Sustainability has become a major requirement for international buyers. Brands are increasingly searching for suppliers who follow responsible sourcing, ethical production and environmentally conscious manufacturing practices.',
     },
+
 
     {
       type: 'list',
@@ -354,16 +380,19 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
 
+
     {
       type: 'heading',
       text: 'How International Buyers Can Source Leather Goods from India',
     },
+
 
     {
       type: 'paragraph',
       text:
         'Choosing the right export partner is essential for successful international trade. Buyers should evaluate manufacturing capability, quality control processes, export experience and communication standards before selecting a supplier.',
     },
+
 
     {
       type: 'list',
@@ -376,15 +405,18 @@ export const BLOG_POSTS: BlogPost[] = [
       ],
     },
 
+
     {
       type: 'heading',
       text: 'Frequently Asked Questions About Indian Leather Goods Export',
     },
 
+
     {
       type: 'heading',
       text: 'Which countries import leather goods from India?',
     },
+
 
     {
       type: 'paragraph',
@@ -392,10 +424,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'Indian leather products are exported to markets across Europe, North America, the Middle East, Africa and Asia due to their quality, craftsmanship and competitive pricing.',
     },
 
+
     {
       type: 'heading',
       text: 'Why are Indian leather goods popular globally?',
     },
+
 
     {
       type: 'paragraph',
@@ -403,10 +437,12 @@ export const BLOG_POSTS: BlogPost[] = [
         'Indian leather goods are popular because they combine traditional craftsmanship, durability, customization options and affordable pricing for international buyers.',
     },
 
+
     {
       type: 'heading',
       text: 'How can buyers purchase leather products from India?',
     },
+
 
     {
       type: 'paragraph',
@@ -414,16 +450,293 @@ export const BLOG_POSTS: BlogPost[] = [
         'International buyers can connect with Indian exporters for bulk orders, OEM manufacturing, private labeling and customized leather product solutions.',
     },
 
+
     {
       type: 'quote',
       text:
         'The future of global leather sourcing belongs to suppliers who combine craftsmanship, quality assurance and sustainable manufacturing. Indian leather exporters are well positioned to support this growing demand.',
     },
 
+
     {
       type: 'paragraph',
       text:
         'At Indusglobal Export, we help international buyers source quality Indian leather products with reliable manufacturing support, export documentation assistance and global shipping solutions. Our focus is building long-term partnerships with brands, wholesalers and importers worldwide.',
+    },
+  ],
+},
+{
+  slug: 'top-10-best-export-companies-from-india-to-dubai',
+  title: 'Top 10 Best Export Companies From India to Dubai',
+  excerpt:
+    'Discover the top Indian export companies supplying high-quality products to Dubai and the UAE. Compare leading exporters across textiles, agriculture, leather goods, jewellery, and industrial products.',
+  category: 'Export Guide',
+  author: 'Indus Global Exports',
+  authorRole: 'Export Research Team',
+  date: '2026-08-07',
+  readTime: '12 min read',
+  image:
+    'https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1600',
+  tags: [
+    'Export Companies',
+    'Dubai',
+    'UAE',
+    'India',
+    'B2B',
+    'Merchant Exporter',
+    'Global Trade',
+  ],
+  content: [
+    {
+      type: 'paragraph',
+      text: 'Dubai is one of the largest trading and re-export hubs in the Middle East, importing billions of dollars worth of products from India every year. Indian exporters are known for competitive pricing, international quality standards, reliable logistics, and strong manufacturing capabilities. Whether you are an importer, wholesaler, distributor, retailer, or procurement manager, selecting the right export partner is essential for long-term business success.',
+    },
+    {
+      type: 'paragraph',
+      text: 'To help buyers make informed sourcing decisions, we have compiled a list of the Top 10 Best Export Companies From India to Dubai. These companies have been selected based on export experience, product quality, international reputation, customer satisfaction, supply chain efficiency, and commitment to global trade standards.',
+    },
+    {
+      type: 'heading',
+      text: '1. Tata International Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'Tata International Limited is one of India’s most respected international trading companies and a part of the Tata Group. The company exports leather products, engineering goods, industrial equipment, and value-added trading solutions to buyers across Dubai, the UAE, and many other international markets.',
+    },
+    {
+      type: 'heading',
+      text: 'Why Choose Tata International?',
+    },
+    {
+      type: 'list',
+      items: [
+        'Decades of global export experience',
+        'Strong international supply chain',
+        'Strict quality assurance standards',
+        'Trusted Tata Group reputation',
+        'Reliable logistics and timely deliveries',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '2. Indus Global Exports',
+    },
+    {
+      type: 'paragraph',
+      text: 'Indus Global Exports is a fast-growing Indian merchant export company dedicated to supplying premium-quality Indian products to international buyers. The company works with verified manufacturers and trusted suppliers across India to deliver products that meet global quality standards with competitive pricing and dependable logistics.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Its product portfolio includes Indian spices, textiles, agricultural products, leather goods, handicrafts, jaggery, natural sweeteners, and customized merchant export solutions. Every shipment undergoes strict quality inspection and professional export documentation to ensure smooth international trade.',
+    },
+    {
+      type: 'heading',
+      text: 'Why Choose Indus Global Exports?',
+    },
+    {
+      type: 'list',
+      items: [
+        'Wide portfolio of Indian export products',
+        'Customized sourcing solutions for B2B buyers',
+        'Reliable merchant export services',
+        'Strict quality inspection before shipment',
+        'Competitive factory-direct pricing',
+        'Timely delivery and transparent communication',
+        'Professional export documentation',
+        'Dedicated support for importers, wholesalers, distributors, and retailers',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '3. Rajesh Exports Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'Rajesh Exports Limited is globally recognized as one of the world’s largest manufacturers and exporters of gold jewellery. The company supplies premium-quality jewellery to international retailers, wholesalers, and distributors across Dubai, the UAE, and other global markets. Its commitment to craftsmanship, innovation, and international quality standards has made it a trusted name in the jewellery industry.',
+    },
+    {
+      type: 'heading',
+      text: 'Why Buyers Trust Rajesh Exports',
+    },
+    {
+      type: 'list',
+      items: [
+        'Internationally recognized jewellery manufacturer',
+        'Premium-quality craftsmanship',
+        'Modern manufacturing facilities',
+        'Strong export presence in UAE and GCC countries',
+        'Competitive global pricing',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '4. Adani Enterprises Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'Adani Enterprises Limited is one of India’s largest multinational business groups with extensive experience in international trade. Through its integrated logistics infrastructure, ports, and global supply chain network, the company exports agricultural products, minerals, industrial commodities, and energy-related products to buyers across the Middle East, including Dubai and the UAE.',
+    },
+    {
+      type: 'heading',
+      text: 'Key Strengths',
+    },
+    {
+      type: 'list',
+      items: [
+        'World-class logistics infrastructure',
+        'Strong international trade network',
+        'Large-scale export capabilities',
+        'Efficient supply chain management',
+        'Global market presence',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '5. MMTC Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'MMTC Limited is one of India’s largest public-sector international trading organizations. The company exports minerals, metals, fertilizers, precious metals, and industrial commodities to buyers across the world. Its government-backed reputation, decades of experience, and reliable export processes make it a trusted partner for international businesses.',
+    },
+    {
+      type: 'heading',
+      text: 'Key Highlights',
+    },
+    {
+      type: 'list',
+      items: [
+        'Government-backed enterprise',
+        'Global commodity trading expertise',
+        'Strong international buyer network',
+        'Reliable export documentation',
+        'Long-standing market reputation',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '6. ITC Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'ITC Limited is among India’s leading exporters of agricultural commodities and value-added food products. The company exports coffee, spices, wheat, rice, processed foods, and several other agricultural products to international markets, including the UAE. ITC is widely respected for maintaining high food safety standards and sustainable sourcing practices.',
+    },
+    {
+      type: 'heading',
+      text: 'Why ITC is Popular Among Importers',
+    },
+    {
+      type: 'list',
+      items: [
+        'Premium agricultural products',
+        'Sustainable sourcing practices',
+        'Global food safety standards',
+        'Reliable international supply chain',
+        'Trusted multinational brand',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '7. LT Foods Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'LT Foods Limited is internationally recognized for its premium-quality basmati rice brands. The company exports to more than 80 countries and has built a strong customer base across the UAE, Saudi Arabia, Europe, and North America. With modern processing facilities and strict quality standards, LT Foods continues to be one of India’s leading food exporters.',
+    },
+    {
+      type: 'heading',
+      text: 'Key Advantages',
+    },
+    {
+      type: 'list',
+      items: [
+        'Premium basmati rice exporter',
+        'International food certifications',
+        'Modern processing facilities',
+        'Global distribution network',
+        'Consistent product quality',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '8. KRBL Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'KRBL Limited is one of the world’s largest exporters of basmati rice and is best known for its flagship India Gate Basmati Rice brand. The company supplies premium-quality rice to supermarkets, hotels, food service providers, and distributors throughout Dubai, the UAE, and the wider Middle East.',
+    },
+    {
+      type: 'heading',
+      text: 'Why KRBL?',
+    },
+    {
+      type: 'list',
+      items: [
+        'Global leader in rice exports',
+        'Premium-quality products',
+        'Advanced quality control systems',
+        'Strong Middle East distribution network',
+        'International certifications',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '9. Vardhman Textiles Limited',
+    },
+    {
+      type: 'paragraph',
+      text: 'Vardhman Textiles Limited is one of India’s leading textile manufacturers and exporters. The company produces premium-quality yarn, fabrics, and textile materials supplied to apparel brands and manufacturers across international markets. Its focus on innovation, sustainability, and quality has earned global recognition.',
+    },
+    {
+      type: 'heading',
+      text: 'Key Features',
+    },
+    {
+      type: 'list',
+      items: [
+        'Modern textile manufacturing',
+        'Sustainable production practices',
+        'International quality certifications',
+        'Strong export experience',
+        'Trusted by global apparel brands',
+      ],
+    },
+    {
+      type: 'heading',
+      text: '10. Trident Group',
+    },
+    {
+      type: 'paragraph',
+      text: 'Trident Group is a globally recognized manufacturer and exporter of premium home textile products. The company supplies towels, bed linen, yarn, and paper products to customers in more than 100 countries, including major importers in Dubai and the UAE. Trident is known for advanced manufacturing technology and sustainable production processes.',
+    },
+    {
+      type: 'heading',
+      text: 'Why Importers Prefer Trident',
+    },
+    {
+      type: 'list',
+      items: [
+        'Premium-quality home textiles',
+        'Advanced manufacturing technology',
+        'Sustainable production processes',
+        'Global distribution network',
+        'Strong international reputation',
+      ],
+    },
+    {
+      type: 'heading',
+      text: 'Final Thoughts',
+    },
+    {
+      type: 'paragraph',
+      text: 'Choosing the best export company from India to Dubai depends on your industry, sourcing requirements, quality expectations, and long-term business goals. While large corporations often specialize in specific industries such as jewellery, rice, textiles, or industrial products, merchant exporters provide greater sourcing flexibility across multiple product categories.',
+    },
+    {
+      type: 'paragraph',
+      text: 'Indus Global Exports stands out by offering customized sourcing solutions, competitive pricing, strict quality control, professional export documentation, and dependable logistics. Whether you are looking for spices, agricultural products, textiles, leather goods, handicrafts, natural sweeteners, or other Indian products, partnering with an experienced exporter can simplify procurement and ensure consistent product quality for your business.',
+    },
+    {
+      type: 'quote',
+      text: 'The right export partner is not just a supplier—it is a long-term business partner that helps you grow through quality, reliability, and consistent international trade.',
     },
   ],
 },
